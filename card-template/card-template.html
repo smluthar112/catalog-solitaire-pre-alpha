@@ -23,6 +23,7 @@
   
   body {
     font-family: Helvetica, monospace;
+    font-weight: bold;
     overflow-wrap: break-word; /* my hero! */
     background-color: var(--off-blue);
     font-size: 50px;
@@ -61,7 +62,6 @@
     text-align: center;
     height: auto;
     width: 50px;
-    font-weight: bold;
     background-color: var(--off-white);
   }
   
@@ -124,8 +124,13 @@
     top: 92px;
   }
   
+  .emoji.seasons.summer {
+    top: 138px;
+  }
+  
   .emoji.clusters { 
     /* start with subclasses; work your way upward */
+    color: var(--off-blue);
     line-height: 1.1;
     font-size: 40px;
     height: auto;
@@ -147,7 +152,6 @@
   
 </style>
 
-
 <body>
 
   <div class="frame">
@@ -164,8 +168,10 @@
     <div class="emoji seasons fall">🍁</div>
     <div class="emoji seasons winter">❄️</div>
     <div class="emoji seasons spring">🌸</div>
-    <div class="emoji clusters first-lower">💾🎨</div>
-    <div class="emoji clusters second-upper">🧩🛠️</div>
+    <div class="emoji seasons summer">☀️</div>
+    <div class="emoji clusters first-lower">CORE</div>
+    <!-- resolving that annoying little gap when cluster left blank? -->
+    <div class="emoji clusters second-upper"></div>
     <!--
     <div class="class-title">This is the name of the course keep it centered change size if needed? Media query?? Why does it inch down like that? Top property??</div>
     <div class="season-suit"></div>
