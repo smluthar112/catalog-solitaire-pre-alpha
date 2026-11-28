@@ -2,7 +2,83 @@
 <!-- let = .csv (reference locally) --> 
 <!-- integrate with...javascript cms template, html template template --> 
 
+
 <style>
+  
+  :root { /* Define all variables here */
+    --frame-width: 25px;
+    --border-width: 21px;
+    --frame-height: 35px;
+    --multiplier: 15;
+    --corner-curve: 30px;
+    --off-white: #f7ffef;
+    --off-black: #0f0f0f;
+    --off-blue: #5a99ff;
+  }
+  
+  * { 
+    /* Ensure padding and margin are part of width calculations */
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Helvetica, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    place-items: center;
+    min-height: 100vh;
+    line-height: 0.95;
+    margin: 0;
+  }
+  
+  .frame {
+    position: relative;
+    width: calc(var(--frame-width) * var(--multiplier));
+    height: calc(var(--frame-height) * var(--multiplier));
+    border: 1px solid;
+    box-shadow: 20px 20px var(--off-black);
+    border-radius: var(--corner-curve);
+    background-color: var(--off-white);
+  }
+  
+  .fun-border {
+    position: absolute;
+    border: var(--off-blue) solid 1px;
+    height: calc(var(--frame-height) * var(--multiplier));
+    width: calc(var(--frame-width) * var(--multiplier));
+    scale: 0.78 0.95;
+  }
+  
+  .department {
+    position: absolute;
+    text-align: center;
+    font-size: 50px;
+    height: auto;
+    width: 50px;
+    margin: 20px 15px;
+    padding: 5px 0px 5px 0px;
+    background-color: var(--off-white);
+    overflow-wrap: break-word; /* my hero! */
+    font-weight: bold;
+  }
+  
+  .course-number {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    margin: 20px 15px;
+    padding: 5px 0px 5px 0px;
+    text-align: center;
+    font-size: 50px;
+    height: auto;
+    width: 50px;
+    background-color: var(--off-white);
+    overflow-wrap: break-word; /* my hero! */
+    font-weight: bold;
+  }
+  
+/*
   * {
     box-sizing: border-box;
   }
@@ -11,7 +87,7 @@
     --frame-width: 25px;
     --frame-height: 35px;
     --multiplier: 15;
-    --corner-curve: 15px;
+    --corner-curve: 30px;
   }
 
   body {
@@ -88,17 +164,24 @@
     width: 50px;
     height: 150px;
   }
+
+*/
   
 </style>
+
 
 <body>
 
   <div class="frame">
+    <div class="fun-border"></div>
     <div class="placeholder-image"></div>
-    <div class="class-number">MADD #####</div>
+    <div class="department">MADD</div>
+    <div class="course-number">12345</div>
+    <!--
     <div class="class-title">This is the name of the course keep it centered change size if needed? Media query?? Why does it inch down like that? Top property??</div>
     <div class="season-suit"></div>
     <div class="cluster-suit"></div>
+    -->
   </div>
 
 </body>
