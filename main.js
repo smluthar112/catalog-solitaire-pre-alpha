@@ -6,5 +6,9 @@ let state = {
 }
 
 async function loadCourseData () {
-  let res = await fetch('data/historic.csv')
+  let res = await fetch('SanaiyaWentMADD-PostEditing.csv')
+  let csv = await res.text() 
+  state.data = nn.parse(csv)
 }
+
+nn.on('load', loadCourseData)

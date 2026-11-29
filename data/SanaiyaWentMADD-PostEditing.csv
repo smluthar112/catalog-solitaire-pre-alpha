@@ -1,58 +1,58 @@
-,Course Number,Class Title,fall,winter,spring,summer,Requirement,cluster01,cluster02
-0,10101,Foundations in Media Art and Design,False,False,True,False,Theory OR Elective,ALL,
-1,10245,Serious Play: Video Games and Global Politics,False,False,True,False,Theory OR Elective,🕹️♟️,
-2,12320,Critical Videogame Studies,False,False,False,True,Theory OR Elective,🕹️♟️,
-3,12350,Black Game Theory,False,True,False,False,Theory OR Elective,🕹️♟️,
-4,12355,Sounding Bodies,False,False,True,False,Theory OR Elective,🎛️🔊,
-5,12360,Introduction to Video Game Music Studies,False,True,False,False,Theory OR Elective,🎛️🔊,🕹️♟️
-6,13403,Digital Futures,False,True,False,False,Theory OR Elective,✨🎬,💾🎨
-7,14109,AI at the Archive,False,True,False,False,Theory OR Elective,💾🎨,
-8,14350,Videogame Level Design,False,True,False,False,Theory OR Elective,🕹️♟️,🧩🛠️
-9,14370,Critical Approaches to Civilization,False,False,True,False,Theory OR Elective,🕹️♟️,
-10,14900,"Narratives of Investigation, Games of Investigation",False,False,True,False,Theory OR Elective,🕹️♟️,✨🎬
-11,14920,Comparative Media Poetics: Horror,False,False,True,False,Theory OR Elective,✨🎬,🕹️♟️
-12,14925,Myths at Play: Greek Mythology in Video Games,False,True,False,False,Theory OR Elective,🕹️♟️,
-13,14945,Digital Storytelling,False,True,False,False,Theory OR Elective,🕹️♟️,✨🎬
-14,15200,Design History,False,True,False,False,History OR Elective,🧩🛠️,
-15,15300,The Loop as Form,False,False,True,False,History OR Elective,✨🎬,🕹️♟️
-16,15303,Closure and Infinity in Digital Media,False,False,True,False,History OR Elective,✨🎬,🕹️♟️
-17,15403,History of Creative Computing,False,True,False,False,History OR Elective,💾🎨,
-18,15430,History of Indie Games,False,True,False,False,History OR Elective,🕹️♟️,
-19,15630,Television in an Age of Change,False,True,True,False,History OR Elective,✨🎬,
-20,18740,Global and Transnational Television,False,False,True,False,History OR Elective,✨🎬,
-21,20000,Retro Media,False,False,True,False,Practice OR Elective,💾🎨,🧩🛠️
-22,20200,Branding and Counterbranding,False,True,False,False,Practice OR Elective,🧩🛠️,
-23,20403,Conscious Media Practices in the Age of Brain Rot,False,False,True,False,Practice OR Elective,🧩🛠️,💾🎨
-24,20404,From Failure to Filter: S#bversions &amp; E/olutions in Glitch Art,False,False,True,False,Practice OR Elective,💾🎨,
-25,20500,ARTGAMES,False,True,False,False,Practice OR Elective,🕹️♟️,🧩🛠️
-26,20600,AI + Art: artificial.horse,False,False,True,False,Practice OR Elective,💾🎨,
-27,20601,AI + Video,False,False,True,False,Practice OR Elective,💾🎨,
-28,20624,New Forms in DJing,False,True,True,False,Practice OR Elective,🎛️🔊,
-29,20703,Computer as Theater,False,False,True,False,Practice OR Elective,💻⚡️,✨🎬
-30,21500,Metamedia Design Studio,False,False,False,False,Practice OR Elective,🧩🛠️,💾🎨
-31,22322,Introduction to Game Design,False,True,True,False,Practice OR Elective,🧩🛠️,🕹️♟️
-32,22400,How Games Get Made: Exploring Roles in Game Development,False,False,True,False,Practice OR Elective,🕹️♟️,
-33,22506,Algorithmic Music Online,False,True,True,False,Practice OR Elective,💾🎨,🎛️🔊
-34,22800,3D Modeling and Sculpting for Video Games,False,True,False,False,Practice OR Elective,🧩🛠️,🕹️♟️
-35,22920,Art and Digital Fabrication,False,True,True,False,Practice OR Elective,💾🎨,
-36,23220,"Inventing, Engineering and Understanding Interactive Devices",False,True,True,False,Practice OR Elective,💾🎨,
-37,23631,Internet Art & Web Design,False,True,False,False,Practice OR Elective,💾🎨,
-38,23632,Generative Art Online,False,True,True,False,Practice OR Elective,💾🎨,
-39,23635,"Collaborations, Collectives, and Community",False,True,False,False,Practice OR Elective,💾🎨,
-40,23640,Embodied Data and Gamified Interfaces,False,True,False,False,Practice OR Elective,💾🎨,
-41,23645,Body and the Digital,False,True,True,False,Practice OR Elective,💾🎨,
-42,23650,Culture Jamming in the Digital Age,False,True,False,False,Practice OR Elective,💾🎨,
-43,23655,Collaborative Artware,False,True,True,False,Practice OR Elective,✨🎬,
-44,24410,Transmedia Puzzle Design & Performance,False,False,False,False,Practice OR Elective,🧩🛠️,
-45,24540,Multimedia Fashion Design,False,True,False,False,Practice OR Elective,✨🎬,
-46,24820,Video Game Music Production and Sound Design,False,False,True,False,Practice OR Elective,🎛️🔊,🕹️♟️
-47,24900,Embodied Digital Performance and Virtual Production,False,True,False,False,Practice OR Elective,💾🎨,
-48,24930,Designing Virtual Space While Staying Alive,False,False,True,False,Practice OR Elective,✨🎬,💾🎨
-49,24935,Introduction to Immersive Environments,False,True,False,False,Practice OR Elective,✨🎬,💾🎨
-50,25630,"Games, Rules, Stories, Genres",False,True,True,False,Elective,🕹️♟️,✨🎬
-51,26200,Hands-On Multimedia Design,False,False,False,True,Elective,🧩🛠️,💾🎨
-52,26210,Media Art and Design Practice,True,True,True,True,Elective,CORE,
-53,29400,Media Arts and Design Capstone Colloquium,False,True,False,False,Elective,🧢🪨,
-54,29401,Capstone I: Methodologies,False,False,False,False,Elective,🧢🪨,
-55,29402,Capstone II: Production,False,True,False,False,Elective,🧢🪨,
-56,29700,MADD Reading and Research,True,True,True,True,Elective,🔍🔎,
+,Course Number,Class Title,autumn,winter,spring,summer,Requirement,cluster01,cluster02
+0,10101,Foundations in Media Art and Design,🍁, ,🌸, ,Theory OR Elective,ALL,
+1,10245,Serious Play: Video Games and Global Politics, , ,🌸, ,Theory OR Elective,🕹️♟️,
+2,12320,Critical Videogame Studies,🍁, , ,☀️,Theory OR Elective,🕹️♟️,
+3,12350,Black Game Theory, ,❄️, , ,Theory OR Elective,🕹️♟️,
+4,12355,Sounding Bodies, , ,🌸, ,Theory OR Elective,🎛️🔊,
+5,12360,Introduction to Video Game Music Studies, ,❄️, , ,Theory OR Elective,🎛️🔊,🕹️♟️
+6,13403,Digital Futures, ,❄️, , ,Theory OR Elective,✨🎬,💾🎨
+7,14109,AI at the Archive,🍁,❄️, , ,Theory OR Elective,💾🎨,
+8,14350,Videogame Level Design, ,❄️, , ,Theory OR Elective,🕹️♟️,🧩🛠️
+9,14370,Critical Approaches to Civilization, , ,🌸, ,Theory OR Elective,🕹️♟️,
+10,14900,"Narratives of Investigation, Games of Investigation", , ,🌸, ,Theory OR Elective,🕹️♟️,✨🎬
+11,14920,Comparative Media Poetics: Horror,🍁, ,🌸, ,Theory OR Elective,✨🎬,🕹️♟️
+12,14925,Myths at Play: Greek Mythology in Video Games, ,❄️, , ,Theory OR Elective,🕹️♟️,
+13,14945,Digital Storytelling, ,❄️, , ,Theory OR Elective,🕹️♟️,✨🎬
+14,15200,Design History, ,❄️, , ,History OR Elective,🧩🛠️,
+15,15300,The Loop as Form, , ,🌸, ,History OR Elective,✨🎬,🕹️♟️
+16,15303,Closure and Infinity in Digital Media, , ,🌸, ,History OR Elective,✨🎬,🕹️♟️
+17,15403,History of Creative Computing, ,❄️, , ,History OR Elective,💾🎨,
+18,15430,History of Indie Games, ,❄️, , ,History OR Elective,🕹️♟️,
+19,15630,Television in an Age of Change,🍁,❄️,🌸, ,History OR Elective,✨🎬,
+20,18740,Global and Transnational Television, , ,🌸, ,History OR Elective,✨🎬,
+21,20000,Retro Media, , ,🌸, ,Practice OR Elective,💾🎨,🧩🛠️
+22,20200,Branding and Counterbranding, ,❄️, , ,Practice OR Elective,🧩🛠️,
+23,20403,Conscious Media Practices in the Age of Brain Rot, , ,🌸, ,Practice OR Elective,🧩🛠️,💾🎨
+24,20404,From Failure to Filter: S#bversions &amp; E/olutions in Glitch Art, , ,🌸, ,Practice OR Elective,💾🎨,
+25,20500,ARTGAMES,🍁,❄️, , ,Practice OR Elective,🕹️♟️,🧩🛠️
+26,20600,AI + Art: artificial.horse, , ,🌸, ,Practice OR Elective,💾🎨,
+27,20601,AI + Video,🍁, ,🌸, ,Practice OR Elective,💾🎨,
+28,20624,New Forms in DJing, ,❄️,🌸, ,Practice OR Elective,🎛️🔊,
+29,20703,Computer as Theater, , ,🌸, ,Practice OR Elective,💻⚡️,✨🎬
+30,21500,Metamedia Design Studio,🍁, , , ,Practice OR Elective,🧩🛠️,💾🎨
+31,22322,Introduction to Game Design, ,❄️,🌸, ,Practice OR Elective,🧩🛠️,🕹️♟️
+32,22400,How Games Get Made: Exploring Roles in Game Development, , ,🌸, ,Practice OR Elective,🕹️♟️,
+33,22506,Algorithmic Music Online,🍁,❄️,🌸, ,Practice OR Elective,💾🎨,🎛️🔊
+34,22800,3D Modeling and Sculpting for Video Games, ,❄️, , ,Practice OR Elective,🧩🛠️,🕹️♟️
+35,22920,Art and Digital Fabrication, ,❄️,🌸, ,Practice OR Elective,💾🎨,
+36,23220,"Inventing, Engineering and Understanding Interactive Devices", ,❄️,🌸, ,Practice OR Elective,💾🎨,
+37,23631,Internet Art & Web Design,🍁,❄️, , ,Practice OR Elective,💾🎨,
+38,23632,Generative Art Online, ,❄️,🌸, ,Practice OR Elective,💾🎨,
+39,23635,"Collaborations, Collectives, and Community", ,❄️, , ,Practice OR Elective,💾🎨,
+40,23640,Embodied Data and Gamified Interfaces, ,❄️, , ,Practice OR Elective,💾🎨,
+41,23645,Body and the Digital,🍁,❄️,🌸, ,Practice OR Elective,💾🎨,
+42,23650,Culture Jamming in the Digital Age, ,❄️, , ,Practice OR Elective,💾🎨,
+43,23655,Collaborative Artware,🍁,❄️,🌸, ,Practice OR Elective,✨🎬,
+44,24410,Transmedia Puzzle Design & Performance,🍁, , , ,Practice OR Elective,🧩🛠️,
+45,24540,Multimedia Fashion Design, ,❄️, , ,Practice OR Elective,✨🎬,
+46,24820,Video Game Music Production and Sound Design,🍁, ,🌸, ,Practice OR Elective,🎛️🔊,🕹️♟️
+47,24900,Embodied Digital Performance and Virtual Production, ,❄️, , ,Practice OR Elective,💾🎨,
+48,24930,Designing Virtual Space While Staying Alive, , ,🌸, ,Practice OR Elective,✨🎬,💾🎨
+49,24935,Introduction to Immersive Environments, ,❄️, , ,Practice OR Elective,✨🎬,💾🎨
+50,25630,"Games, Rules, Stories, Genres",🍁,❄️,🌸, ,Elective,🕹️♟️,✨🎬
+51,26200,Hands-On Multimedia Design, , , ,☀️,Elective,🧩🛠️,💾🎨
+52,26210,Media Art and Design Practice,🍁,❄️,🌸,☀️,Elective,CORE,
+53,29400,Media Arts and Design Capstone Colloquium,🍁,❄️, , ,Elective,🧢🪨,
+54,29401,Capstone I: Methodologies,🍁, , , ,Elective,🧢🪨,
+55,29402,Capstone II: Production, ,❄️, , ,Elective,🧢🪨,
+56,29700,MADD Reading and Research,🍁,❄️,🌸,☀️,Elective,🔍🔎,
