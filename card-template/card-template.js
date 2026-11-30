@@ -5,10 +5,12 @@ class InfoCard extends HTMLElement {
     return ['course_number', 
             'class_title', 
             'department', 
+            'department_abbreviation',
             'autumn', 
             'winter', 
             'spring', 
             'summer', 
+            'requirement',
             'cluster1_name', 
             'cluster2_name', 
             'cluster1_emoji', 
@@ -38,10 +40,12 @@ class InfoCard extends HTMLElement {
     const course_number = this.getAttribute('course_number')
     const class_title = this.getAttribute('class_title')
     const department = this.getAttribute('department')
+    const department_abbreviation = this.getAttribute('department_abbreviation')
     const autumn = this.getAttribute('autumn')
     const winter = this.getAttribute('winter')
     const spring = this.getAttribute('spring')
     const summer = this.getAttribute('summer')
+    const requirement = this.getAttribute('requirement')
     const cluster1_name = this.getAttribute('cluster1_name')
     const cluster2_name = this.getAttribute('cluster2_name')
     const cluster1_emoji = this.getAttribute('cluster1_emoji')
@@ -226,9 +230,9 @@ class InfoCard extends HTMLElement {
 
       <div class="frame">
         <div class="fun-border"></div>
-        <div class="text-stuff department">
+        <div class="text-stuff department" title=${department_abbreviation}>
         ${department}</div>
-        <div class="text-stuff course-number">
+        <div class="text-stuff course-number" title=${requirement}>
         ${course_number}</div>
         <img class="placeholder-image-upper" src="https://drive.google.com/thumbnail?id=1iw-AmKWo2IERuqg_QVDrD3CQzBfUxB_T" alt="a great image">
         <img class="placeholder-image-lower" src="https://drive.google.com/thumbnail?id=1iw-AmKWo2IERuqg_QVDrD3CQzBfUxB_T" alt="a great image">
