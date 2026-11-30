@@ -95,6 +95,7 @@ class CourseCard extends HTMLElement {
       }
 
       .frame {
+        bottom: 140px;
         position: relative;
         width: var(--final-frame-width);
         height: var(--final-frame-height);

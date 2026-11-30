@@ -33,3 +33,14 @@ main {
   line-height: 0.95;
   margin: 0;
 }
+
+button {
+  font-family: Helvetica, monospace, Papyrus;
+  background-color: var(--off-white);
+  cursor: pointer;
+}
+
+/* https://www.w3schools.com/css/tryit.asp?filename=trycss_cursor */
+title {
+  cursor: help;
+}
