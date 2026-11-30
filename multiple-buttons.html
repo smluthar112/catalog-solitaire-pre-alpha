@@ -1,0 +1,78 @@
+<!DOCTYPE html> 
+
+<html lang="en-US">
+  
+<button>click</button>
+<button>clicky_poo</button>
+<!-- from stackoverflow 
+https://stackoverflow.com/questions/10116594/multiple-javascript-buttons-variables -->
+  
+<!-- Source - https://stackoverflow.com/a/10116674
+-- Posted by ajax333221, modified by community. See post 'Timeline' for change history
+-- Retrieved 2026-11-29, License - CC BY-SA 3.0 -->
+
+<input type="button" onclick="myFunction('test');" value="Button 1" />
+<input type="button" onclick="myFunction('hi');" value="Button 2" />
+
+
+<h1>
+  <span id="points">0</span>
+  points!!!
+</h1>
+
+</html>
+<script src="https://cdn.jsdelivr.net/gh/netizenorg/netnet-standard-library@1.0.1/build/nn.min.js"></script>
+<script>
+  
+  // https://stackoverflow.com/questions/10116594/multiple-javascript-buttons-variables
+  
+  // global state variable
+  let state = {
+    points: 0,
+    wins: 0
+  }
+  
+  // game logic 
+  function checkWinState () {
+    if (state.points >= 4) {
+      alert('you win!!!!')
+      state.wins += 1
+      state.points = 0
+      nn.get('#points').content(state.points)
+    }
+    
+    if (state.wins >= 4) {
+      alert('wow you love this game!!!')
+    }
+  }
+  
+  function addPoint () {
+    state.points += 1
+    nn.get('#points').content(state.points)
+    checkWinState()
+  }
+  
+  function clickAnything (b) {
+    b.on('click', addPoint)
+  }
+  
+  // setup event listenters
+  
+  // all buttons do the same thing
+  nn.getAll('button').forEach(clickAnything)
+  
+  // from stackoverflow
+  // Source - https://stackoverflow.com/a/10116674
+  // Posted by ajax333221, modified by community. See post 'Timeline' for change history
+  // Retrieved 2026-11-29, License - CC BY-SA 3.0
+
+  function myFunction(str) {
+      if(str.length > 3){
+          alert("big");
+      }else{
+          alert("small");
+      }
+  }
+
+
+</script>
