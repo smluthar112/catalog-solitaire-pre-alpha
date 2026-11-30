@@ -226,7 +226,6 @@ class InfoCard extends HTMLElement {
 
       <div class="frame">
         <div class="fun-border"></div>
-        <div class="placeholder-image"></div>
         <div class="text-stuff department">
         ${department}</div>
         <div class="text-stuff course-number">
