@@ -1,15 +1,39 @@
+:root {
+  /* Define all variables here */
+  --frame-width: 25px;
+  --border-width: 21px;
+  --frame-height: 35px;
+  --multiplier: 15;
+  --final-frame-width: calc(var(--frame-width) * var(--multiplier));
+  --final-frame-height: calc(var(--frame-height) * var(--multiplier));
+  --course-name-height: calc(var(--final-frame-height) * 0.38);
+  --course-name-width: calc(var(--final-frame-width) * 0.55);
+  --corner-curve: 30px;
+  --off-white: #f7ffef;
+  --off-black: #0f0f0f;
+  --off-blue: #5a99ff;
+}
+
+* {
+  /* Ensure padding and margin are part of width calculations */
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff; /* not working */
+}
+
 main {
-      font-family: Helvetica, monospace;
-      font-weight: bold;
-      overflow-wrap: break-word;
-      /* my hero! */
-      background-color: var(--off-blue);
-      font-size: 50px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      place-items: center;
-      min-height: 100vh;
-      line-height: 0.95;
-      margin: 0;
-    }
+  font-family: Helvetica, monospace, Papyrus;
+  font-weight: bold;
+  overflow-wrap: break-word;
+  /* my hero! */
+  font-size: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  place-items: center;
+  min-height: 100vh;
+  line-height: 0.95;
+  margin: 0;
+}
