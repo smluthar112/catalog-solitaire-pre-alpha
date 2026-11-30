@@ -1,0 +1,15 @@
+main {
+      font-family: Helvetica, monospace;
+      font-weight: bold;
+      overflow-wrap: break-word;
+      /* my hero! */
+      background-color: var(--off-blue);
+      font-size: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      place-items: center;
+      min-height: 100vh;
+      line-height: 0.95;
+      margin: 0;
+    }

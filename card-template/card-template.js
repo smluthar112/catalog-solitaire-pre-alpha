@@ -57,7 +57,7 @@ class CourseCard extends HTMLElement {
 
     this.shadowRoot.innerHTML = `
     <style>
-      :root {
+      :host {
         /* Define all variables here */
         --frame-width: 25px;
         --border-width: 21px;
@@ -230,9 +230,9 @@ class CourseCard extends HTMLElement {
 
       <div class="frame">
         <div class="fun-border"></div>
-        <div class="text-stuff department" title=${department_abbreviation}>
+        <div class="text-stuff department" title="${department_abbreviation}">
         ${department}</div>
-        <div class="text-stuff course-number" title=${requirement}>
+        <div class="text-stuff course-number" title="${requirement}">
         ${course_number}</div>
         <img class="placeholder-image-upper" src="https://drive.google.com/thumbnail?id=1iw-AmKWo2IERuqg_QVDrD3CQzBfUxB_T" alt="a great image">
         <img class="placeholder-image-lower" src="https://drive.google.com/thumbnail?id=1iw-AmKWo2IERuqg_QVDrD3CQzBfUxB_T" alt="a great image">
@@ -240,13 +240,13 @@ class CourseCard extends HTMLElement {
           ${autumn_suit}</div>
         <div class="emoji seasons winter" title="${winter}">
           ${winter_suit}</div>
-        <div class="emoji seasons spring" title=${spring}>
+        <div class="emoji seasons spring" title="${spring}">
           ${spring_suit}</div>
-        <div class="emoji seasons summer" title=${summer}>
+        <div class="emoji seasons summer" title="${summer}">
           ${summer_suit}</div>
         <div class="emoji clusters first-lower" title="${cluster1_name}">
         ${cluster1_emoji}</div>
-        <div class="emoji clusters second-upper" title=${cluster2_name}>
+        <div class="emoji clusters second-upper" title="${cluster2_name}">
         ${cluster2_emoji}</div>
         <div class="course-name">
         ${class_title}</div>
