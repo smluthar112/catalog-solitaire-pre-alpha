@@ -36,7 +36,7 @@ main {
 
 nav {
   position: absolute;
-  left: 17vw;
+  left: 14vw;
   margin: 12px;
   display: flex;
   justify-content: center;
@@ -60,8 +60,8 @@ button {
   border-radius: 5px;
   border: 1px var(--off-black);
   box-shadow: 5px 6px var(--off-black);
-  width: 8vw;
-  height: 3vh;
+  width: 10vw;
+  height: 3.25vh;
   appearance: none;
   font-family: Helvetica, monospace, Papyrus;
   font-weight: bold;
@@ -69,6 +69,15 @@ button {
   cursor: pointer;
   position: relative;
 }
+
+button.previous {
+  cursor: w-resize;
+}
+
+button.next {
+  cursor: e-resize;
+}
+
 
 /* https://www.w3schools.com/css/tryit.asp?filename=trycss_cursor */
 title {
