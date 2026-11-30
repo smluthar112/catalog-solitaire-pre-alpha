@@ -19,10 +19,6 @@
   box-sizing: border-box;
 }
 
-body {
-  background-color: #ffffff; /* not working */
-}
-
 main {
   font-family: Helvetica, monospace, Papyrus;
   font-weight: bold;
