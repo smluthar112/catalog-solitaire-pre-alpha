@@ -59,15 +59,15 @@ class CourseCard extends HTMLElement {
     <style>
       :host {
         /* Define all variables here */
-        --frame-width: 25px;
+        --frame-width: 25/880*100vw;
         --border-width: 21px;
-        --frame-height: 35px;
-        --multiplier: 15;
+        --frame-width: 25/880*100vw;
+        --multiplier: 12;
         --final-frame-width: calc(var(--frame-width) * var(--multiplier));
         --final-frame-height: calc(var(--frame-height) * var(--multiplier));
         --course-name-height: calc(var(--final-frame-height) * 0.38);
         --course-name-width: calc(var(--final-frame-width) * 0.55);
-        --corner-curve: 30px;
+        --corner-curve:  calc(var(--final-frame-height) * 30/525);
         --off-white: #f7ffef;
         --off-black: #0f0f0f;
         --off-blue: #5a99ff;
@@ -84,7 +84,7 @@ class CourseCard extends HTMLElement {
         overflow-wrap: break-word;
         /* my hero! */
         background-color: var(--off-blue);
-        font-size: 50px;
+        font-size: calc(var(--final-frame-height) * 50/525);
         display: flex;
         justify-content: center;
         align-items: center;
@@ -99,19 +99,21 @@ class CourseCard extends HTMLElement {
         right: 7vw;
         width: var(--final-frame-width);
         height: var(--final-frame-height);
-        box-shadow: 20px 20px var(--off-black);
+        box-shadow:  calc(var(--final-frame-height) * 20/525)
+        calc(var(--final-frame-height) * 20/525)
+        var(--off-black);
         border-radius: var(--corner-curve);
         background-color: var(--off-white);
       }
 
       .fun-border {
         position: absolute;
-        border-radius: 10px;
-        border: var(--off-blue) solid 1px;
+        border-radius: calc(var(--final-frame-height) * 10/525);
+        border: var(--off-blue) solid calc(var(--final-frame-height) * 1/525);
         height: calc(var(--frame-height) * var(--multiplier));
         width: calc(var(--frame-width) * var(--multiplier));
         scale: 0.79 0.87;
-        border-width: 4px;
+        border-width: calc(var(--final-frame-height) * 4/525);
       }
 
       .text-stuff {
@@ -120,21 +122,29 @@ class CourseCard extends HTMLElement {
         position: absolute;
         text-align: center;
         height: auto;
-        width: 50px;
+        width: calc(var(--final-frame-height) * 50/525);
         background-color: var(--off-white);
       }
 
       .text-stuff.department {
         top: 0px;
-        margin: 20px 15px;
-        padding: 5px 0px 5px 0px;
+        margin: calc(var(--final-frame-height) * 20/525)
+        calc(var(--final-frame-height) * 15/525);
+        padding: calc(var(--final-frame-height) * 5/525)
+        0px
+        calc(var(--final-frame-height) * 5/525)
+        0px;
       }
 
       .text-stuff.course-number {
         bottom: 0px;
         right: 0px;
-        margin: 20px 15px;
-        padding: 5px 0px 5px 0px;
+        margin: calc(var(--final-frame-height) * 20/525)
+        calc(var(--final-frame-height) * 15/525);
+        padding: calc(var(--final-frame-height) * 5/525)
+        0px
+        calc(var(--final-frame-height) * 5/525)
+        0px;
       }
 
       img {
@@ -143,29 +153,28 @@ class CourseCard extends HTMLElement {
         height: calc(var(--frame-height) * var(--multiplier));
         width: calc(var(--frame-width) * var(--multiplier));
         scale: 0.55 0.38;
-        border: 0px dashed;
-        border-radius: 10px;
+        border-radius: calc(var(--final-frame-height) * 10/525);
       }
 
       img.placeholder-image-upper {
-        bottom: 105px;
+        bottom: calc(var(--final-frame-height) * 0.2);
       }
 
       img.placeholder-image-lower {
-        top: 105px;
+        top: calc(var(--final-frame-height) * 0.2);
         opacity: 20%;
         rotate: 180deg;
       }
 
       .course-name {
         box-sizing: border-box;
-        padding: 10px;
+        padding: calc(var(--final-frame-height) * 10/525);
         position: absolute;
         height: var(--course-name-height);
         width: var(--course-name-width);
         left: calc((var(--final-frame-width) - var(--course-name-width))/2);
-        top: calc((var(--final-frame-height) - var(--course-name-height))/2 + 105px);
-        border-radius: 10px;
+        top: calc((var(--final-frame-height) - var(--course-name-height))/2 +  calc(var(--final-frame-height) * 105/525));
+        border-radius: calc(var(--final-frame-height) * 10/525);
         display: flex;
         text-align: center;
         justify-content: center;
@@ -177,7 +186,7 @@ class CourseCard extends HTMLElement {
       .emoji {
         cursor: help;
         position: absolute;
-        font-size: 40px;
+        font-size: calc(var(--final-frame-height) * 40/525);
         text-align: center;
         background-color: var(--off-white);
       }
@@ -185,9 +194,13 @@ class CourseCard extends HTMLElement {
       .emoji.seasons {
         right: 0px;
         height: auto;
-        width: 50px;
-        margin: 20px 15px;
-        padding: 5px 0px 5px 0px;
+        width: calc(var(--final-frame-height) * 50/525);
+        margin: calc(var(--final-frame-height) * 20/525)
+        calc(var(--final-frame-height) * 15/525);
+        padding: calc(var(--final-frame-height) * 5/525) 
+        0px 
+        calc(var(--final-frame-height) * 5/525) 
+        0px;
       }
 
       .emoji.seasons.fall {
@@ -195,25 +208,26 @@ class CourseCard extends HTMLElement {
       }
 
       .emoji.seasons.winter {
-        top: 46px;
+        top: calc(var(--final-frame-height) * 46/525);
       }
 
       .emoji.seasons.spring {
-        top: 92px;
+        top: calc(var(--final-frame-height) * 92/525);
       }
 
       .emoji.seasons.summer {
-        top: 138px;
+        top: calc(var(--final-frame-height) * 138/525);
       }
 
       .emoji.clusters {
         /* start with subclasses; work your way upward */
         color: var(--off-blue);
         line-height: 1.1;
-        font-size: 40px;
+        font-size: calc(var(--final-frame-height) * 40/525);
         height: auto;
-        width: 50px;
-        margin: 20px 15px;
+        width: calc(var(--final-frame-height) * 50/525);
+        margin: calc(var(--final-frame-height) * 20/525)
+        calc(var(--final-frame-height) * 15/525);
         padding: 0px 0px 0px 0px;
       }
 
@@ -225,7 +239,7 @@ class CourseCard extends HTMLElement {
 
       .emoji.clusters.second-upper {
         left: 0px;
-        top: 245px;
+        top: calc(var(--final-frame-height) * 235/525);
       }
     </style>
 

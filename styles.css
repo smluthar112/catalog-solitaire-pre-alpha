@@ -1,14 +1,14 @@
 :root {
   /* Define all variables here */
-  --frame-width: 25px;
+  --frame-width: 25/880*100vw;
   --border-width: 21px;
-  --frame-height: 35px;
-  --multiplier: 15;
+  --frame-height: calc(1.4*var(--frame-width));
+  --multiplier: 12;
   --final-frame-width: calc(var(--frame-width) * var(--multiplier));
   --final-frame-height: calc(var(--frame-height) * var(--multiplier));
   --course-name-height: calc(var(--final-frame-height) * 0.38);
   --course-name-width: calc(var(--final-frame-width) * 0.55);
-  --corner-curve: 30px;
+  --corner-curve: calc(var(--final-frame-height) * 30/525);
   --off-white: #f7ffef;
   --off-black: #0f0f0f;
   --off-blue: #5a99ff;
@@ -24,7 +24,7 @@ main {
   font-weight: bold;
   overflow-wrap: break-word;
   /* my hero! */
-  font-size: 50px;
+  font-size: calc(var(--final-frame-height) * 50/525);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -36,16 +36,19 @@ main {
 
 nav {
   position: absolute;
-  left: 20vw;
+  left: 17vw;
   margin: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 2vw;
 }
 
 nav.to-fro {
-  bottom: 12vh;
+  bottom: 10vh;
 }
 
 nav.i-want {
-  top: 12vh;
+  top: 13vh;
 }
 
 ul {
