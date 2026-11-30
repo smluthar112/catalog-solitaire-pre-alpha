@@ -1,5 +1,5 @@
 // Special thanks to Nick Briz for the template
-class InfoCard extends HTMLElement {
+class CourseCard extends HTMLElement {
 
   static get observedAttributes() {
     return ['course_number', 
@@ -257,3 +257,5 @@ class InfoCard extends HTMLElement {
   }
 
 }
+
+customElements.define('course-card', CourseCard)
