@@ -1,52 +1,75 @@
 // Special thanks to Nick Briz for the template
 class InfoCard extends HTMLElement {
-  
+
   static get observedAttributes() {
-    return ['title', 'num', // from the template
-            'dept', 'cluster01', 'cluster02', // my additions
-            'fall', 'winter', 'spring', 'summer'] // even more 
+    return ['course_number', 
+            'class_title', 
+            'department', 
+            'autumn', 
+            'winter', 
+            'spring', 
+            'summer', 
+            'cluster1_name', 
+            'cluster2_name', 
+            'cluster1_emoji', 
+            'cluster2_emoji', 
+            'autumn_suit', 
+            'winter_suit', 
+            'spring_suit', 
+            'summer_suit']
   }
 
   constructor() {
     super()
-    this.attachShadow({ mode: 'open'})
+    this.attachShadow({
+      mode: 'open'
+    })
   }
-  
+
   connectedCallback() {
     this.render()
   }
-  
+
   attributeChangedCallback() {
     this.render()
   }
-  
+
   render() {
-    const title = this.getAttribute('title')
-    const num = this.getAttribute('num')
-    const dept = this.getAttribute('dept')
-    const cluster01 = this.getAttribute('cluster01')
-    const cluster02 = this.getAttribute('cluster02')
-    const fall = this.getAttribute('fall')
+    const course_number = this.getAttribute('course_number')
+    const class_title = this.getAttribute('class_title')
+    const department = this.getAttribute('department')
+    const autumn = this.getAttribute('autumn')
     const winter = this.getAttribute('winter')
     const spring = this.getAttribute('spring')
     const summer = this.getAttribute('summer')
-  
-  
-  this.shadowRoot.innerHTML = `
-    <style>
+    const cluster1_name = this.getAttribute('cluster1_name')
+    const cluster2_name = this.getAttribute('cluster2_name')
+    const cluster1_emoji = this.getAttribute('cluster1_emoji')
+    const cluster2_emoji = this.getAttribute('cluster2_emoji')
+    const autumn_suit = this.getAttribute('autumn_suit')
+    const winter_suit = this.getAttribute('winter_suit')
+    const spring_suit = this.getAttribute('spring_suit')
+    const summer_suit = this.getAttribute('summer_suit')
 
-      :root { /* Define all variables here */
+    this.shadowRoot.innerHTML = `
+    <style>
+      :root {
+        /* Define all variables here */
         --frame-width: 25px;
         --border-width: 21px;
         --frame-height: 35px;
         --multiplier: 15;
+        --final-frame-width: calc(var(--frame-width) * var(--multiplier));
+        --final-frame-height: calc(var(--frame-height) * var(--multiplier));
+        --course-name-height: calc(var(--final-frame-height) * 0.38);
+        --course-name-width: calc(var(--final-frame-width) * 0.55);
         --corner-curve: 30px;
         --off-white: #f7ffef;
         --off-black: #0f0f0f;
         --off-blue: #5a99ff;
       }
 
-      * { 
+      * {
         /* Ensure padding and margin are part of width calculations */
         box-sizing: border-box;
       }
@@ -54,7 +77,8 @@ class InfoCard extends HTMLElement {
       body {
         font-family: Helvetica, monospace;
         font-weight: bold;
-        overflow-wrap: break-word; /* my hero! */
+        overflow-wrap: break-word;
+        /* my hero! */
         background-color: var(--off-blue);
         font-size: 50px;
         display: flex;
@@ -68,8 +92,8 @@ class InfoCard extends HTMLElement {
 
       .frame {
         position: relative;
-        width: calc(var(--frame-width) * var(--multiplier));
-        height: calc(var(--frame-height) * var(--multiplier));
+        width: var(--final-frame-width);
+        height: var(--final-frame-height);
         border: 1px solid var(--off-black);
         box-shadow: 20px 20px var(--off-black);
         border-radius: var(--corner-curve);
@@ -125,6 +149,23 @@ class InfoCard extends HTMLElement {
       img.placeholder-image-lower {
         top: 105px;
         opacity: 20%;
+        rotate: 180deg;
+      }
+
+      .course-name {
+        box-sizing: border-box;
+        padding: 10px;
+        position: absolute;
+        height: var(--course-name-height);
+        width: var(--course-name-width);
+        left: calc((var(--final-frame-width) - var(--course-name-width))/2);
+        top: calc((var(--final-frame-height) - var(--course-name-height))/2 + 105px);
+        border-radius: 10px;
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        font-size: 3cqi; /* A new relative unit */
       }
 
       .emoji {
@@ -158,7 +199,7 @@ class InfoCard extends HTMLElement {
         top: 138px;
       }
 
-      .emoji.clusters { 
+      .emoji.clusters {
         /* start with subclasses; work your way upward */
         color: var(--off-blue);
         line-height: 1.1;
@@ -166,45 +207,50 @@ class InfoCard extends HTMLElement {
         height: auto;
         width: 50px;
         margin: 20px 15px;
-        padding: 5px 0px 5px 0px;
+        padding: 0px 0px 0px 0px;
       }
 
-      .emoji.clusters.first-lower { 
+      .emoji.clusters.first-lower {
         left: 0px;
         bottom: 0px;
-        padding: 5px 0px 0px 0px;
+        padding: 0px 0px 0px 0px;
       }
 
-      .emoji.clusters.second-upper { 
+      .emoji.clusters.second-upper {
         left: 0px;
         top: 245px;
       }
+    </style>
 
-  </style>
-  
-  <body>
+    <body>
 
-    <div class="frame">
-      <div class="fun-border"></div>
-      <div class="placeholder-image"></div>
-      <div class="text-stuff department">${dept}</div>
-      <div class="text-stuff course-number">${num}</div>
-      <img class="placeholder-image-upper" 
-           src="https://drive.google.com/thumbnail?id=1iw-AmKWo2IERuqg_QVDrD3CQzBfUxB_T" 
-           alt="a great image">
-      <img class="placeholder-image-lower" 
-           src="https://drive.google.com/thumbnail?id=1iw-AmKWo2IERuqg_QVDrD3CQzBfUxB_T" 
-           alt="a great image">
-      <div class="emoji seasons fall">${fall}</div>
-      <div class="emoji seasons winter">${winter}</div>
-      <div class="emoji seasons spring">${spring}</div>
-      <div class="emoji seasons summer">${summer}</div>
-      <div class="emoji clusters first-lower">❄️❄️</div>
-      <div class="emoji clusters second-upper">❄️❄️</div>
-    </div>
+      <div class="frame">
+        <div class="fun-border"></div>
+        <div class="placeholder-image"></div>
+        <div class="text-stuff department">
+        ${department}</div>
+        <div class="text-stuff course-number">
+        ${course_number}</div>
+        <img class="placeholder-image-upper" src="https://drive.google.com/thumbnail?id=1iw-AmKWo2IERuqg_QVDrD3CQzBfUxB_T" alt="a great image">
+        <img class="placeholder-image-lower" src="https://drive.google.com/thumbnail?id=1iw-AmKWo2IERuqg_QVDrD3CQzBfUxB_T" alt="a great image">
+        <div class="emoji seasons fall" title="${autumn}">
+          ${autumn_suit}</div>
+        <div class="emoji seasons winter" title="${winter}">
+          ${winter_suit}</div>
+        <div class="emoji seasons spring" title=${spring}>
+          ${spring_suit}</div>
+        <div class="emoji seasons summer" title=${summer}>
+          ${summer_suit}</div>
+        <div class="emoji clusters first-lower" title="${cluster1_name}">
+        ${cluster1_emoji}</div>
+        <div class="emoji clusters second-upper" title=${cluster2_name}>
+        ${cluster2_emoji}</div>
+        <div class="course-name">
+        ${class_title}</div>
+      </div>
 
-  </body>`
-  
+    </body>`
+
   }
-    
+
 }
