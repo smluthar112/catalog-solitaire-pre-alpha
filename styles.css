@@ -34,10 +34,37 @@ main {
   margin: 0;
 }
 
+nav {
+  position: absolute;
+  left: 20vw;
+  margin: 12px;
+}
+
+nav.to-fro {
+  bottom: 12vh;
+}
+
+nav.i-want {
+  top: 12vh;
+}
+
+ul {
+  font-size: 40px;
+}
+
 button {
+  font-size: 1.75cqi;
+  border-radius: 5px;
+  border: 1px var(--off-black);
+  box-shadow: 5px 6px var(--off-black);
+  width: 8vw;
+  height: 3vh;
+  appearance: none;
   font-family: Helvetica, monospace, Papyrus;
+  font-weight: bold;
   background-color: var(--off-white);
   cursor: pointer;
+  position: relative;
 }
 
 /* https://www.w3schools.com/css/tryit.asp?filename=trycss_cursor */

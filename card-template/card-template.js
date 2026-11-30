@@ -93,13 +93,12 @@ class CourseCard extends HTMLElement {
         line-height: 0.95;
         margin: 0;
       }
-
+  
       .frame {
-        bottom: 140px;
         position: relative;
+        right: 7vw;
         width: var(--final-frame-width);
         height: var(--final-frame-height);
-        border: 1px solid var(--off-black);
         box-shadow: 20px 20px var(--off-black);
         border-radius: var(--corner-curve);
         background-color: var(--off-white);
@@ -116,6 +115,7 @@ class CourseCard extends HTMLElement {
       }
 
       .text-stuff {
+        cursor: help;
         line-height: 0.9;
         position: absolute;
         text-align: center;
@@ -171,9 +171,11 @@ class CourseCard extends HTMLElement {
         justify-content: center;
         align-items: center;
         font-size: 3cqi; /* A new relative unit */
+        overflow-wrap: break-word;
       }
 
       .emoji {
+        cursor: help;
         position: absolute;
         font-size: 40px;
         text-align: center;
