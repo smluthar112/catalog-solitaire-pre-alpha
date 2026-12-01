@@ -37,23 +37,23 @@ class CourseCard extends HTMLElement {
   }
 
   render() {
-    const course_number = this.getAttribute('course_number')
-    const class_title = this.getAttribute('class_title')
-    const department = this.getAttribute('department')
-    const department_abbreviation = this.getAttribute('department_abbreviation')
-    const autumn = this.getAttribute('autumn')
-    const winter = this.getAttribute('winter')
-    const spring = this.getAttribute('spring')
-    const summer = this.getAttribute('summer')
-    const requirement = this.getAttribute('requirement')
-    const cluster1_name = this.getAttribute('cluster1_name')
-    const cluster2_name = this.getAttribute('cluster2_name')
-    const cluster1_emoji = this.getAttribute('cluster1_emoji')
-    const cluster2_emoji = this.getAttribute('cluster2_emoji')
-    const autumn_suit = this.getAttribute('autumn_suit')
-    const winter_suit = this.getAttribute('winter_suit')
-    const spring_suit = this.getAttribute('spring_suit')
-    const summer_suit = this.getAttribute('summer_suit')
+    const course_number_0 = this.getAttribute('course_number')
+    const class_title_0 = this.getAttribute('class_title')
+    const department_0 = this.getAttribute('department')
+    const department_abbreviation_0 = this.getAttribute('department_abbreviation')
+    const autumn_0 = this.getAttribute('autumn')
+    const winter_0 = this.getAttribute('winter')
+    const spring_0 = this.getAttribute('spring')
+    const summer_0 = this.getAttribute('summer')
+    const requirement_0 = this.getAttribute('requirement')
+    const cluster1_name_0 = this.getAttribute('cluster1_name')
+    const cluster2_name_0 = this.getAttribute('cluster2_name')
+    const cluster1_emoji_0 = this.getAttribute('cluster1_emoji')
+    const cluster2_emoji_0 = this.getAttribute('cluster2_emoji')
+    const autumn_suit_0 = this.getAttribute('autumn_suit')
+    const winter_suit_0 = this.getAttribute('winter_suit')
+    const spring_suit_0 = this.getAttribute('spring_suit')
+    const summer_suit_0 = this.getAttribute('summer_suit')
 
     this.shadowRoot.innerHTML = `
     <style>
@@ -252,26 +252,26 @@ class CourseCard extends HTMLElement {
 
       <div class="frame">
         <div class="fun-border"></div>
-        <div class="text-stuff department" title="${department_abbreviation}">
-        ${department}</div>
-        <div class="text-stuff course-number" title="${requirement}">
-        ${course_number}</div>
+        <div class="text-stuff department" title="${department_abbreviation_0}">
+        ${department_0}</div>
+        <div class="text-stuff course-number" title="${requirement_0}">
+        ${course_number_0}</div>
         <img class="placeholder-image-upper" src="https://drive.google.com/thumbnail?id=1iw-AmKWo2IERuqg_QVDrD3CQzBfUxB_T" alt="a great image">
         <img class="placeholder-image-lower" src="https://drive.google.com/thumbnail?id=1iw-AmKWo2IERuqg_QVDrD3CQzBfUxB_T" alt="a great image">
-        <div class="emoji seasons fall" title="${autumn}">
-          ${autumn_suit}</div>
-        <div class="emoji seasons winter" title="${winter}">
-          ${winter_suit}</div>
-        <div class="emoji seasons spring" title="${spring}">
-          ${spring_suit}</div>
-        <div class="emoji seasons summer" title="${summer}">
-          ${summer_suit}</div>
-        <div class="emoji clusters first-lower" title="${cluster1_name}">
-        ${cluster1_emoji}</div>
-        <div class="emoji clusters second-upper" title="${cluster2_name}">
-        ${cluster2_emoji}</div>
+        <div class="emoji seasons fall" title="${autumn_0}">
+          ${autumn_suit_0}</div>
+        <div class="emoji seasons winter" title="${winter_0}">
+          ${winter_suit_0}</div>
+        <div class="emoji seasons spring" title="${spring_0}">
+          ${spring_suit_0}</div>
+        <div class="emoji seasons summer" title="${summer_0}">
+          ${summer_suit_0}</div>
+        <div class="emoji clusters first-lower" title="${cluster1_name_0}">
+        ${cluster1_emoji_0}</div>
+        <div class="emoji clusters second-upper" title="${cluster2_name_0}">
+        ${cluster2_emoji_0}</div>
         <div class="course-name">
-        ${class_title}</div>
+        ${class_title_0}</div>
       </div>
 
     </body>`

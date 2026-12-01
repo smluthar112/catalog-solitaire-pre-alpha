@@ -9,7 +9,7 @@ let state = {
   elective: 0
 }
 
-import { requirement } from 'card-template/card-template.js'
+// import { requirement } from 'card-template/card-template.js'
 
 async function loadCourseData () {
   let res = await fetch('SanaiyaWentMADD-PostEditing.csv')
@@ -22,12 +22,38 @@ function randomClass () {
   state.course = r
   const obj = state.data[r]
   console.log(r, obj)
-  const course_num = obj['course_number']
+  const t = obj['class title']
   const card = nn.get('#my_name_is_course_card')
-  card.set('course_number', 'course_num')
+  card.set('class_title', t)
 }
 
 // Shuffle as an extension of randomClass()
 
 nn.on('load', loadCourseData)
 nn.get('#shuffler').on('click', randomClass)
+
+//from the csv...
+//course_number,class_title,department,department_abbreviation,autumn,winter,spring,summer,requirement,cluster1_name,cluster2_name,cluster1_emoji,cluster2_emoji,autumn_suit,winter_suit,spring_suit,summer_suit
+
+//from the index.html...
+//and all javascript variables are this plus _0 appendage
+/*
+ id="my_name_is_course_card"
+      course_number="00000"
+      class_title="Placeholder Class Title"
+      department="????"
+      department_abbreviation="placeholder tooltip"
+      autumn="placeholder tooltip"
+      winter="placeholder tooltip"
+      spring="placeholder tooltip"
+      summer="placeholder tooltip"
+      requirement="placeholder tooltip"
+      cluster1_name="placeholder tooltip"
+      cluster2_name=""
+      cluster1_emoji=""
+      cluster2_emoji=""
+      autumn_suit="."
+      winter_suit="."
+      spring_suit="."
+      summer_suit=".">
+*/
