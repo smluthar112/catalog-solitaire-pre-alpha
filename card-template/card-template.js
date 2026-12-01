@@ -95,8 +95,8 @@ class CourseCard extends HTMLElement {
       }   
 
       .frame {
-        max-width: 400px;
-        max-height: calc(1.4 * 400px);
+        /* max-width: 400px; */
+        /* max-height: calc(1.4 * 400px); */
         position: relative;
         right: 7vw;
         width: var(--final-frame-width);
@@ -114,8 +114,8 @@ class CourseCard extends HTMLElement {
         border: var(--off-blue) solid calc(var(--final-frame-height) * 1/525);
         height: calc(var(--frame-height) * var(--multiplier));
         width: calc(var(--frame-width) * var(--multiplier));
-        max-width: 400px;
-        max-height: calc(1.4 * 400px);
+        /* max-width: 400px; */
+        /* max-height: calc(1.4 * 400px); */
         scale: 0.79 0.87;
         border-width: calc(var(--final-frame-height) * 4/525);
       }
