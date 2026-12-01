@@ -183,7 +183,7 @@ class CourseCard extends HTMLElement {
         text-align: center;
         justify-content: center;
         align-items: center;
-        font-size: 3cqi; /* A new relative unit */
+        font-size: 2.75cqi; /* A new relative unit */
         overflow-wrap: break-word;
       }
 
