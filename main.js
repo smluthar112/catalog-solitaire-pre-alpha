@@ -23,9 +23,10 @@ function randomClass () {
   state.course = r
   const obj = state.data[r]
   console.log(r, obj)
-  const card = nn.get('#sanaiya')
+  
   
   //a loop would be good here
+  const card = nn.get('#sanaiya')
   const cn = obj['course number'] // csv column name
   card.set('course_number', cn) // html attribute, js variable
   const ct = obj['class title']
@@ -34,11 +35,30 @@ function randomClass () {
   card.set('department', d)
   const da = obj['department abbreviation']
   card.set('department_abbreviation', da)
+  
   const q1 = obj['autumn']
   card.set('autumn', q1)
+  const q1_emoji = obj['autumn suit']
+  card.set('autumn_suit', q1_emoji)
+  
+  const q2 = obj['winter']
+  card.set('winter', q2)
+  const q2_emoji = obj['winter suit']
+  card.set('winter_suit', q2_emoji)
+  
+  const q3 = obj['spring']
+  card.set('spring', q3)
+  const q3_emoji = obj['spring suit']
+  card.set('spring_suit', q3_emoji)
+  
+  const q4 = obj['summer']
+  card.set('summer', q4)
+  const q4_emoji = obj['summer suit']
+  card.set('summer_suit', q4_emoji)
 }
 
 function clickOnYeah () {
+  // get an attribute from html, then do an if-then
   state.theory += 1
   nn.get('#theory_points').content(state.theory)
   state.history += 1
