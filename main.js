@@ -19,6 +19,7 @@ async function loadCourseData () {
 }
 
 function randomClass () {
+  // +1 or -1 to go forward or back
   const r = nn.randomInt(state.data.length)
   state.course = r
   const obj = state.data[r]
@@ -55,6 +56,14 @@ function randomClass () {
   card.set('summer', q4)
   const q4_emoji = obj['summer suit']
   card.set('summer_suit', q4_emoji)
+  
+  const c1 = obj['cluster1 name']
+  card.set('cluster1_name', c1)
+  const c1_emoji = obj['cluster1 emoji']
+  card.set('cluster1_emoji', c1_emoji)
+  
+  const req = obj['requirement']
+  card.set('requirement', req)
 }
 
 function clickOnYeah () {

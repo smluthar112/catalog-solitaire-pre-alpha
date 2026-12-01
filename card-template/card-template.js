@@ -226,8 +226,8 @@ class CourseCard extends HTMLElement {
       .emoji.clusters {
         /* start with subclasses; work your way upward */
         color: var(--off-blue);
-        line-height: 1.1;
-        font-size: calc(var(--final-frame-height) * 40/525);
+        line-height: 0.9;
+        font-size: calc(var(--final-frame-height) * 40/525 + 0);
         height: auto;
         width: calc(var(--final-frame-height) * 50/525);
         margin: calc(var(--final-frame-height) * 20/525)
