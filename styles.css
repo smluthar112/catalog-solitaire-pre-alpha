@@ -34,12 +34,22 @@ main {
   margin: 0;
 }
 
+/*
+@media (min-width: 1100px) {
+  course-card {
+    display: none;
+    content: "sorry"
+    }
+}
+*/
+
 nav {
   position: absolute;
   left: 14vw;
   margin: 12px;
   display: flex;
   justify-content: center;
+  align-items: center;
   gap: 2vw;
 }
 
@@ -49,6 +59,13 @@ nav.to-fro {
 
 nav.i-want {
   top: 13vh;
+}
+
+@media (max-width: 800px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    }
 }
 
 ul {
