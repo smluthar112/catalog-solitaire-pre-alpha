@@ -3,9 +3,9 @@
 let state = {
   data: null,
   course: 0,
-  theory: 0, 
-  history: 0, 
-  practice: 0, 
+  theory: 0,
+  history: 0,
+  practice: 0,
   elective: 0
 }
 
@@ -13,7 +13,7 @@ let state = {
 
 async function loadCourseData () {
   let res = await fetch('SanaiyaWentMADD-PostEditing.csv')
-  let csv = await res.text() 
+  let csv = await res.text()
   state.data = nn.parse(csv)
 }
 
@@ -22,9 +22,9 @@ function randomClass () {
   state.course = r
   const obj = state.data[r]
   console.log(r, obj)
-  const t = obj['class title']
-  const card = nn.get('#my_name_is_course_card')
-  card.set('class_title', t)
+  const please_work = obj['class title']
+  const card = nn.get('#sanaiya')
+  card.set('class_title', please_work)
 }
 
 // Shuffle as an extension of randomClass()
