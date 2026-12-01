@@ -59,10 +59,10 @@ class CourseCard extends HTMLElement {
     <style>
       :host {
         /* Define all variables here */
-        --frame-width: 25/880*100vw;
+        --frame-width: 25/880*80vw;
         --frame-height: calc(var(--frame-width) * 1.4);
         --border-width: 21px;
-        --multiplier: 12;
+        --multiplier: 10;
         --final-frame-width: calc(var(--frame-width) * var(--multiplier));
         --final-frame-height: calc(var(--frame-height) * var(--multiplier));
         --course-name-height: calc(var(--final-frame-height) * 0.38);
@@ -112,7 +112,7 @@ class CourseCard extends HTMLElement {
         position: absolute;
         border-radius: calc(var(--final-frame-height) * 10/525);
         border: var(--off-blue) solid calc(var(--final-frame-height) * 1/525);
-        height: calc(var(--frame-height) * var(--multiplier));
+        height: calc(var(--final-frame-height));
         width: calc(var(--frame-width) * var(--multiplier));
         /* max-width: 400px; */
         /* max-height: calc(1.4 * 400px); */
@@ -126,6 +126,7 @@ class CourseCard extends HTMLElement {
         position: absolute;
         text-align: center;
         height: auto;
+        font-size: 3cqi;
         width: calc(var(--final-frame-height) * 50/525);
         background-color: var(--off-white);
       }
@@ -183,14 +184,14 @@ class CourseCard extends HTMLElement {
         text-align: center;
         justify-content: center;
         align-items: center;
-        font-size: 2.75cqi; /* A new relative unit */
+        font-size: 2cqi; /* A new relative unit */
         overflow-wrap: break-word;
       }
 
       .emoji {
         cursor: help;
         position: absolute;
-        font-size: calc(var(--final-frame-height) * 40/525);
+        font-size: 2.5cqi;
         text-align: center;
         background-color: var(--off-white);
       }
@@ -227,7 +228,7 @@ class CourseCard extends HTMLElement {
         /* start with subclasses; work your way upward */
         color: var(--off-blue);
         line-height: 0.9;
-        font-size: calc(var(--final-frame-height) * 40/525 + 0);
+        font-size: 2.5cqi;
         height: auto;
         width: calc(var(--final-frame-height) * 50/525);
         margin: calc(var(--final-frame-height) * 20/525)

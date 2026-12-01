@@ -77,7 +77,7 @@ input {
   border-radius: 5px;
   box-shadow: 5px 6px var(--off-black);
   width: 10vw;
-  height: 3.25vh;
+  height: 5vh;
   font-family: Helvetica, monospace, Papyrus;
   font-weight: bold;
   background-color: var(--off-white);
